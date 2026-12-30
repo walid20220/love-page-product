@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
 <title>صفحة حب مخصصة ♥ — رابط يفتح قلبها</title>
-<meta name="description" content="صفحة حب تفاعلية مخصصة بالاسم والرسالة والصور: قلب يفتح، رسالة تتكتب حرف بحرف، عدّاد أيام وسؤال نعم/لا. اطلبها الآن من Gumroad.">
+<meta name="description" content="صفحة حب تفاعلية مخصصة بالاسم والرسالة: قلب يفتح، رسالة تتكتب حرف بحرف، عدّاد أيام وسؤال نعم/لا. تسليم فوري ذاتي بعد الدفع في Gumroad.">
 <meta property="og:title" content="صفحة حب مخصصة ♥">
 <meta property="og:description" content="صيفط ليها رابط… ملي تفتحو، قلب كيفتح ورسالتك كتكتب قدامها.">
 <meta property="og:type" content="website">
@@ -264,6 +264,25 @@ body.recipient #musicBtn{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),
 .template-box pre{white-space:pre-wrap;font-family:inherit;font-weight:700;line-height:1.95;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 16px}
 .template-box .actions{display:flex;gap:10px;flex-wrap:wrap}
 .template-box .actions .btn{flex:1;min-width:170px}
+
+/* self-service generator */
+.gen{max-width:760px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:clamp(22px,5vw,36px)}
+.unlock-row{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
+.unlock-row input{flex:1;min-width:200px;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:14px;color:var(--ink);padding:12px 14px;min-height:48px}
+#unlockStatus{color:var(--muted);font-weight:700;line-height:1.85;margin:10px 0 20px}
+.gen.unlocked #unlockStatus{color:#7ee2a8}
+.gen-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.gen-actions .btn{flex:1;min-width:170px}
+.result-box{margin-top:24px;border:1.5px dashed var(--accent2);border-radius:24px;padding:22px 18px;text-align:center;background:rgba(255,179,92,.06)}
+.result-box h3{margin:0 0 14px;font-size:1.3rem;font-weight:900}
+#shareLink{width:100%;background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:14px;color:var(--ink);padding:13px 14px;min-height:48px;direction:ltr;text-align:left;font-size:.92rem}
+#qrBox{display:flex;justify-content:center;margin:18px auto 6px;min-height:0}
+#qrBox img,#qrBox canvas{background:#fff;padding:10px;border-radius:16px;max-width:240px;height:auto}
+.result-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.result-actions .btn{flex:1;min-width:150px}
+.result-note{color:var(--muted);font-weight:700;line-height:1.85;margin:14px 0 0}
+.field .note-sm{color:var(--muted);font-size:.88rem;font-weight:700;margin:7px 0 0;line-height:1.7}
+body.shared .topbar,body.shared .sticky-buy{display:none!important}
 </style>
 </head>
 <body data-theme="rose">
@@ -285,12 +304,12 @@ body.recipient #musicBtn{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),
   <div class="sales seller-only">
     <span class="eyebrow">💌 هدية رقمية ما كتنساش</span>
     <h1>صيفط ليها رابط…<br><span class="grad">يفتح قلبها قبل ما يفتح في التيليفون</span></h1>
-    <p class="lead">صفحة حب تفاعلية باسمها ورسالتك وصوركم: قلب كيفتح بضغطة، رسالة كتكتب حرف بحرف، عدّاد أيامكم معاً، وسؤال «نعم / لا» اللي زر لا فيه كيهرب منها 😂</p>
+    <p class="lead">صفحة حب تفاعلية باسمها ورسالتك: قلب كيفتح بضغطة، رسالة كتكتب حرف بحرف، عدّاد أيامكم معاً، وسؤال «نعم / لا» اللي زر لا فيه كيهرب منها 😂</p>
     <div class="cta-row">
       <a class="btn cta-main" href="https://walidmix2.gumroad.com/l/knvgp" target="_blank" rel="noopener">♥ اطلب صفحتك من Gumroad — $14</a>
       <a class="btn ghost" href="#demo">👇 جرّب الـ Demo لتحت</a>
     </div>
-    <div class="trust"><span>🔒 دفع آمن عبر Gumroad</span><span>📱 كيخدم في أي تيليفون</span><span>✎ الاسم والرسالة والصور ديالك</span><span>🎁 عيد ميلاد · ذكرى · اعتذار · خطوبة</span><span>⚡ التسليم خلال 24 ساعة</span><span>🌐 الاستضافة 12 شهراً</span></div>
+    <div class="trust"><span>🔒 دفع آمن عبر Gumroad</span><span>📱 كيخدم في أي تيليفون</span><span>✎ الاسم والرسالة والتاريخ واللون ديالك</span><span>🎁 عيد ميلاد · ذكرى · اعتذار · خطوبة</span><span>⚡ تسليم فوري ذاتي — بلا انتظار</span><span>🌐 الاستضافة 12 شهراً</span></div>
   </div>
 
   <div class="feats seller-only">
@@ -301,7 +320,7 @@ body.recipient #musicBtn{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),
   </div>
 
   <p class="demo-label seller-only" id="demo">👇 هادي نسخة تجريبية حقيقية — جرّبها بنفسك<small>اضغط على القلب، نزّل لتحت، وبدّل الاسم والرسالة من «جرّب التخصيص» لفوق</small></p>
-  <p class="demo-note seller-only"><b>ملاحظة مهمة:</b> التخصيص في هاد الـ Demo للتجربة فقط — ما كيتحفظش وما كيتصيفطش، وكيرجع كيف كان ملي تعاود تحلّ الصفحة. الطلب الحقيقي كيبدا بعد الدفع في Gumroad: كتصيفط لينا الاسم والرسالة والصور، وكنصاوبو ليك صفحتك الخاصة وكنرسلو ليك الرابط.</p>
+  <p class="demo-note seller-only"><b>ملاحظة مهمة:</b> التخصيص في هاد الـ Demo للتجربة فقط — ما كيتحفظش وما كيتصيفطش، وكيرجع كيف كان ملي تعاود تحلّ الصفحة. بعد الدفع في Gumroad كيوصلك كود المولّد تلقائياً: كتعمّر الاسم والرسالة والتاريخ واللون، وكيتولّد رابطها الخاص + QR في نفس اللحظة — بلا إيميل وبلا انتظار.</p>
 
   <!-- GATE -->
   <header class="hero" id="hero">
@@ -398,16 +417,16 @@ body.recipient #musicBtn{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),
         <li>قلب كيفتح + انفجار قلوب</li>
         <li>رسالتك مكتوبة حرف بحرف باسمها</li>
         <li>عدّاد أيامكم + أسباب الحب + حكايتكم</li>
-        <li>معرض صوركم والموسيقى الرومانسية</li>
+        <li>معرض صور رومانسية جاهزة والموسيقى</li>
         <li>سؤال «نعم / لا» المرح</li>
         <li>4 ألوان: وردي، بنفسجي، ذهبي، ليلي</li>
         <li>رابط خاص + QR تصيفطو في واتساب أو إنستغرام</li>
-        <li>التسليم خلال 24 ساعة من توصّلنا بتفاصيلك كاملة</li>
+        <li>تسليم فوري ذاتي: رابطك + QR في دقيقة بعد الدفع</li>
         <li>استضافة الصفحة 12 شهراً من نهار التسليم</li>
-        <li>تعديلات صغيرة مجانية خلال 48 ساعة بعد التسليم</li>
+        <li>تعاود تولّد رابط جديد في أي وقت بنفس كود الشراء</li>
       </ul>
       <a class="btn cta-main" style="width:100%" href="https://walidmix2.gumroad.com/l/knvgp" target="_blank" rel="noopener">♥ اشتري الآن من Gumroad</a>
-      <p class="secure">🔒 الدفع آمن ومحمي عبر Gumroad — بلا ما تشارك معلوماتك مع أي حد آخر. بعد الدفع غادي توصلك تعليمات بسيطة باش تصيفط الاسم والرسالة والصور.</p>
+      <p class="secure">🔒 الدفع آمن ومحمي عبر Gumroad — بلا ما تشارك معلوماتك مع أي حد آخر. بعد الدفع كيوصلك كود المولّد تلقائياً من Gumroad، وكتصاوب رابطها بنفسك في دقيقة.</p>
     </div>
   </section>
 
@@ -418,13 +437,75 @@ body.recipient #musicBtn{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),
       <h2>3 خطوات… وتوصلها المفاجأة</h2>
     </div>
     <div class="steps">
-      <div class="step"><div class="num">1</div><h3>اطلب من Gumroad — $14</h3><p>اضغط «اشتري الآن»، خلّص بأمان في Gumroad، وغادي توصلك تعليمات إرسال تفاصيلك.</p></div>
-      <div class="step"><div class="num">2</div><h3>صيفط تفاصيلك</h3><p>بعد الدفع، صيفط لينا: اسمها، توقيعك، المناسبة، رسالتك، تاريخ حكايتكم، صوركم واللون اللي بغيتي — بالنموذج الجاهز لتحت.</p></div>
-      <div class="step"><div class="num">3</div><h3>استلم وصيفط ليها الرابط</h3><p>كنسلّموك صفحتك الخاصة (رابط + QR) خلال 24 ساعة من توصّلنا بتفاصيلك كاملة. صيفطو ليها في واتساب أو إنستغرام… تفتحو، يفتح القلب، وتبدا الرسالة 💖</p></div>
+      <div class="step"><div class="num">1</div><h3>اطلب من Gumroad — $14</h3><p>اضغط «اشتري الآن» وخلّص بأمان في Gumroad — كيوصلك كود المولّد تلقائياً في ملف التسليم.</p></div>
+      <div class="step"><div class="num">2</div><h3>عمّر المولّد (دقيقة وحدة)</h3><p>افتح المولّد لتحت، دخّل الكود، وعمّر اسمها ورسالتك وتاريخ حكايتكم واللون. الصورة اختيارية وكتبقى في تيليفونك.</p></div>
+      <div class="step"><div class="num">3</div><h3>انسخ الرابط وصيفطو ليها فوراً</h3><p>اضغط «توليد» وغادي يخرج ليك رابطها الخاص + QR في نفس اللحظة. صيفطو في واتساب أو إنستغرام… تفتحو، يفتح القلب، وتبدا الرسالة 💖</p></div>
     </div>
   </section>
 
-  <!-- TERMS + ORDER TEMPLATE -->
+
+  <!-- SELF-SERVICE GENERATOR -->
+  <section class="reveal seller-only" id="generator">
+    <div class="sec-head">
+      <div class="k">✦ مولّد صفحتك</div>
+      <h2>بعد الشراء: عمّر وصاوب رابطها في دقيقة</h2>
+      <p>بلا إيميل، بلا انتظار، بلا ما تتواصل مع حتى حد — التسليم فوري وذاتي.</p>
+    </div>
+    <div class="gen" id="genBox">
+      <div class="field">
+        <label for="gCode">كود الشراء</label>
+        <div class="unlock-row">
+          <input id="gCode" type="text" autocomplete="off" placeholder="الكود اللي وصلك من Gumroad بعد الدفع">
+          <button class="btn" id="unlockBtn" type="button">فعّل المولّد</button>
+        </div>
+        <p id="unlockStatus">🔒 المولّد كيتفعّل بالكود اللي كيوصلك تلقائياً في ملف التسليم من Gumroad بعد الدفع.</p>
+      </div>
+      <div class="grid">
+        <div class="field"><label for="gTo">اسمها / اسم الحبيب(ة)</label><input id="gTo" type="text" maxlength="40"></div>
+        <div class="field"><label for="gFrom">توقيعك</label><input id="gFrom" type="text" maxlength="40"></div>
+        <div class="field"><label for="gOccasion">المناسبة</label>
+          <select id="gOccasion">
+            <option>بدون مناسبة — غير حب</option>
+            <option>عيد ميلاد</option>
+            <option>ذكرى الحب</option>
+            <option>اعتذار</option>
+            <option>طلب يد / خطوبة</option>
+          </select>
+        </div>
+        <div class="field"><label for="gDate">تاريخ بداية الحكاية</label><input id="gDate" type="date"></div>
+        <div class="field full"><label for="gMsg">الرسالة</label><textarea id="gMsg" maxlength="450"></textarea></div>
+        <div class="field"><label for="gTheme">لون الصفحة</label>
+          <select id="gTheme">
+            <option value="rose">وردي</option>
+            <option value="violet">بنفسجي</option>
+            <option value="gold">ذهبي</option>
+            <option value="midnight">ليلي</option>
+          </select>
+        </div>
+        <div class="field"><label for="gPhoto">صورة اختيارية (معاينة محلية فقط)</label><input id="gPhoto" type="file" accept="image/*">
+          <p class="note-sm">الصورة كتبقى في جهازك: ما كترفعش وما كتدخلش في الرابط المرسل.</p>
+        </div>
+      </div>
+      <div class="gen-actions">
+        <button class="btn cta-main" id="genBtn" type="button">♥ توليد رابطها الآن</button>
+        <button class="btn ghost" id="genPreview" type="button">👁 عاين النتيجة</button>
+      </div>
+      <div class="result-box" id="genResult" hidden>
+        <h3>رابطها الخاص جاهز 💖</h3>
+        <input id="shareLink" type="text" readonly aria-label="رابطها الخاص">
+        <div id="qrBox" aria-label="QR"></div>
+        <div class="result-actions">
+          <button class="btn" id="copyLink" type="button">📋 انسخ الرابط</button>
+          <a class="btn ghost" id="openLink" href="#" target="_blank" rel="noopener">↗ افتح الرابط للتجربة</a>
+          <a class="btn ghost" id="waLink" href="#" target="_blank" rel="noopener">💬 صيفطو في واتساب</a>
+          <button class="btn ghost" id="dlQr" type="button">⬇ نزّل QR</button>
+        </div>
+        <p class="result-note" id="genNote">صيفط الرابط أو QR ليها في واتساب أو إنستغرام — غادي تفتح نسختها هي فقط: بلا أسعار وبلا أزرار بيع.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TERMS -->
   <section class="reveal seller-only" id="terms">
     <div class="sec-head">
       <div class="k">✦ شروط واضحة</div>
@@ -432,19 +513,10 @@ body.recipient #musicBtn{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),
       <p>السعر $14 مرة وحدة — نفس السعر هنا وفي Gumroad.</p>
     </div>
     <div class="terms">
-      <div class="term"><span class="ic">⚡</span><h3>التسليم: 24 ساعة</h3><p>من لحظة توصّلنا بتفاصيلك كاملة (الاسم، الرسالة، الصور)، كنسلّموك الرابط الخاص + QR خلال 24 ساعة.</p></div>
+      <div class="term"><span class="ic">⚡</span><h3>التسليم: فوري ذاتي</h3><p>مباشرة بعد الدفع: كود المولّد كيوصلك تلقائياً من Gumroad، وكتولّد رابطها + QR بنفسك في دقيقة — بلا انتظار وبلا ما تتواصل مع البائع.</p></div>
       <div class="term"><span class="ic">🌐</span><h3>الاستضافة: 12 شهراً</h3><p>صفحتك كتبقى خدامة على الرابط ديالها 12 شهراً من نهار التسليم، بلا أي مصاريف إضافية في هاد المدة.</p></div>
-      <div class="term"><span class="ic">✎</span><h3>تعديلات صغيرة: 48 ساعة</h3><p>غلط في الاسم؟ تبديل صورة أو كلمة في الرسالة؟ التعديلات الصغيرة مجانية خلال 48 ساعة بعد التسليم.</p></div>
-      <div class="term"><span class="ic">🧪</span><h3>الـ Demo للتجربة فقط</h3><p>اللي كتبدّلو في الـ Demo ما كيتحفظش وما كيتصيفطش لينا. الطلب الحقيقي كيبدا بعد الدفع في Gumroad.</p></div>
-    </div>
-    <div class="template-box">
-      <h3>📋 نموذج تفاصيل الطلب — بعد الدفع</h3>
-      <p>بعد ما تخلّص في Gumroad، انسخ هاد النموذج، عمّرو، وصيفطو لينا مع صوركم بالرد على إيميل تأكيد الطلب من Gumroad (أو عبر وسيلة التواصل المذكورة في صفحة المنتج). كلما كانت التفاصيل كاملة، كلما تسلّمتي صفحتك أسرع.</p>
-      <pre id="orderTemplate"></pre>
-      <div class="actions">
-        <button class="btn" id="copyTemplate" type="button">📋 انسخ النموذج</button>
-        <button class="btn ghost" id="downloadGuide" type="button">⬇ نزّل تعليمات ما بعد الدفع</button>
-      </div>
+      <div class="term"><span class="ic">✎</span><h3>التعديل: في أي وقت</h3><p>غلط في الاسم أو بغيتي تبدّل الرسالة؟ عاود عمّر المولّد بنفس الكود وولّد رابطاً جديداً فوراً، بلا حدود.</p></div>
+      <div class="term"><span class="ic">🧪</span><h3>الـ Demo للتجربة فقط</h3><p>اللي كتبدّلو في الـ Demo ما كيتحفظش وما كيتصيفطش لينا. صفحتك الحقيقية كتولّدها بنفسك في المولّد بعد الدفع.</p></div>
     </div>
   </section>
 
@@ -452,13 +524,13 @@ body.recipient #musicBtn{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),
   <section class="reveal seller-only">
     <div class="sec-head"><div class="k">❓ أسئلة الزبناء</div><h2>قبل ما تطلب</h2></div>
     <div class="faq">
-      <details><summary>كيفاش كنطلب؟</summary><p>اضغط «اشتري الآن» وغادي تمشي مباشرة لصفحة الشراء الآمنة في Gumroad. السعر $14 مرة وحدة — نفس السعر المعروض هنا. خلّص تما، وتوصلك تعليمات إرسال تفاصيلك.</p></details>
+      <details><summary>كيفاش كنطلب؟</summary><p>اضغط «اشتري الآن» وغادي تمشي مباشرة لصفحة الشراء الآمنة في Gumroad. السعر $14 مرة وحدة — نفس السعر المعروض هنا. خلّص تما، وكيوصلك كود المولّد تلقائياً في ملف التسليم.</p></details>
       <details><summary>واش نقدر نجرّب قبل ما نشري؟</summary><p>نعم — الـ Demo اللي في هاد الصفحة هو نفس التجربة: اضغط القلب، بدّل الاسم والرسالة من «جرّب التخصيص»، وشوف النتيجة مباشرة. غير ردّ بالك: تعديلات الـ Demo للتجربة فقط، ما كتحفظش وما كتصيفطش لينا.</p></details>
-      <details><summary>شنو غادي يوقع بعد ما نخلّص؟</summary><p>غادي توصلك تعليمات بسيطة. كتصيفط لينا الاسم، التوقيع، المناسبة، الرسالة، تاريخ حكايتكم، الصور واللون — بالنموذج الجاهز لفوق — وكنصاوبو صفحتك الخاصة وكنرسلو ليك الرابط + QR خلال 24 ساعة من توصّلنا بتفاصيلك كاملة.</p></details>
+      <details><summary>شنو غادي يوقع بعد ما نخلّص؟</summary><p>كيوصلك كود المولّد تلقائياً من Gumroad. كتدخّلو في المولّد في هاد الصفحة، كتعمّر الاسم والرسالة والتاريخ واللون، وكيتولّد رابطها الخاص + QR فوراً. ما كاين لا إيميل لا انتظار لا تواصل مع البائع.</p></details>
       <details><summary>شحال غادي تبقى الصفحة خدامة؟</summary><p>الاستضافة مشمولة 12 شهراً من نهار التسليم، بلا مصاريف إضافية في هاد المدة.</p></details>
-      <details><summary>إلا بغيت نبدّل شي حاجة من بعد؟</summary><p>التعديلات الصغيرة (تصحيح اسم، تبديل صورة، تعديل كلمة في الرسالة) مجانية خلال 48 ساعة بعد التسليم.</p></details>
-      <details><summary>كيفاش غادي توصلها؟</summary><p>برابط خاص (ومعاه QR) تصيفطو ليها في واتساب أو إنستغرام، وكتفتحو مباشرة في التيليفون بلا حتى تطبيق.</p></details>
-      <details><summary>نقدر نبدّل الاسم والصور واللون؟</summary><p>نعم — الاسم، التوقيع، المناسبة، الرسالة، تاريخ البداية، الصور واللون، كلشي قابل للتخصيص في صفحتك الخاصة بعد الطلب.</p></details>
+      <details><summary>إلا بغيت نبدّل شي حاجة من بعد؟</summary><p>عاود افتح المولّد بنفس كود الشراء، بدّل اللي بغيتي، وولّد رابطاً جديداً في نفس اللحظة — بلا حدود وبلا ما تستنى حتى حد.</p></details>
+      <details><summary>كيفاش غادي توصلها؟</summary><p>برابط خاص (ومعاه QR) كتولّدو بنفسك وتصيفطو ليها في واتساب أو إنستغرام، وكتفتحو مباشرة في التيليفون بلا حتى تطبيق — وبلا أسعار أو أزرار بيع.</p></details>
+      <details><summary>نقدر نبدّل الاسم والرسالة واللون؟</summary><p>نعم — الاسم، التوقيع، المناسبة، الرسالة، تاريخ البداية واللون في المولّد. الصورة اختيارية للمعاينة المحلية فقط: ما كترفعش وما كتدخلش في الرابط، والرابط المرسل كيستعمل الصور الرومانسية الجاهزة.</p></details>
       <details><summary>كيفاش كنخلّص؟ واش آمن؟</summary><p>الدفع كيدوز كامل عبر Gumroad، منصة عالمية معروفة للمنتجات الرقمية — معلوماتك البنكية ما كتوصل حتى لشي حد آخر.</p></details>
     </div>
   </section>
@@ -481,7 +553,7 @@ body.recipient #musicBtn{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),
   <div class="veil" id="veil"></div>
   <div class="sheet">
     <h2>خصّص النموذج ✎</h2>
-    <p class="hint">بدّل أي حاجة وشوف النتيجة مباشرة في الصفحة — هكذا غادي تكون صفحتها هي. <b>هاد التخصيص للتجربة فقط: ما كيتحفظش وما كيتصيفطش.</b> الطلب الحقيقي بعد الدفع في Gumroad، فاش كتصيفط لينا الاسم والرسالة والصور.</p>
+    <p class="hint">بدّل أي حاجة وشوف النتيجة مباشرة في الصفحة — هكذا غادي تكون صفحتها هي. <b>هاد التخصيص للتجربة فقط: ما كيتحفظش وما كيتصيفطش.</b> بعد الدفع كيوصلك كود المولّد تلقائياً، وكتولّد رابطها الحقيقي بنفسك في دقيقة.</p>
     <div class="grid">
       <div class="field"><label for="fTo">اسمها / اسم الحبيب(ة)</label><input id="fTo" type="text" value="يا أجمل صدفة" maxlength="40"></div>
       <div class="field"><label for="fFrom">توقيعك</label><input id="fFrom" type="text" value="اللي كيبغيك بزاف" maxlength="40"></div>
@@ -510,6 +582,7 @@ body.recipient #musicBtn{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),
     </div>
     <div class="actions">
       <a class="btn" href="https://walidmix2.gumroad.com/l/knvgp" target="_blank" rel="noopener">عجباتك؟ اطلبها من Gumroad ♥</a>
+      <a class="btn ghost" id="goGen" href="#generator">عندي الكود — افتح المولّد</a>
       <button class="btn ghost" id="closePanel" type="button">شوف النتيجة ♥</button>
     </div>
   </div>
@@ -517,6 +590,7 @@ body.recipient #musicBtn{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),
 
 <div class="toast" id="toast"></div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 var $=function(id){return document.getElementById(id)};
 var state={opened:false,typed:false,yesScale:1,noTries:0};
@@ -715,14 +789,14 @@ var I18N={
 "💌 هدية رقمية ما كتنساش":"💌 An unforgettable digital gift",
 "صيفط ليها رابط…":"Send her a link…",
 "يفتح قلبها قبل ما يفتح في التيليفون":"that opens her heart before it opens on her phone",
-"صفحة حب تفاعلية باسمها ورسالتك وصوركم: قلب كيفتح بضغطة، رسالة كتكتب حرف بحرف، عدّاد أيامكم معاً، وسؤال «نعم / لا» اللي زر لا فيه كيهرب منها 😂":"An interactive love page with her name, your message and your photos: a heart that opens with one tap, a letter typed letter by letter, a counter of your days together, and a Yes/No question where the No button runs away 😂",
+"صفحة حب تفاعلية باسمها ورسالتك: قلب كيفتح بضغطة، رسالة كتكتب حرف بحرف، عدّاد أيامكم معاً، وسؤال «نعم / لا» اللي زر لا فيه كيهرب منها 😂":"An interactive love page with her name and your message: a heart that opens with one tap, a letter typed letter by letter, a counter of your days together, and a Yes/No question where the No button runs away 😂",
 "♥ اطلب صفحتك من Gumroad — $14":"♥ Order your page on Gumroad — $14",
 "👇 جرّب الـ Demo لتحت":"👇 Try the demo below",
 "🔒 دفع آمن عبر Gumroad":"🔒 Secure payment via Gumroad",
 "📱 كيخدم في أي تيليفون":"📱 Works on any phone",
-"✎ الاسم والرسالة والصور ديالك":"✎ Your names, message & photos",
+"✎ الاسم والرسالة والتاريخ واللون ديالك":"✎ Your names, message, date & color",
 "🎁 عيد ميلاد · ذكرى · اعتذار · خطوبة":"🎁 Birthday · Anniversary · Apology · Proposal",
-"⚡ التسليم خلال 24 ساعة":"⚡ Delivered within 24 hours",
+"⚡ تسليم فوري ذاتي — بلا انتظار":"⚡ Instant self-delivery — no waiting",
 "🌐 الاستضافة 12 شهراً":"🌐 12 months hosting",
 "قلب كيفتح":"A heart that opens",
 "أول ضغطة كتفتح القلب وتنفجر قلوب صغيرة في الشاشة كاملة.":"The first tap opens the heart and little hearts burst across the screen.",
@@ -735,7 +809,7 @@ var I18N={
 "👇 هادي نسخة تجريبية حقيقية — جرّبها بنفسك":"👇 This is a real working demo — try it yourself",
 "اضغط على القلب، نزّل لتحت، وبدّل الاسم والرسالة من «جرّب التخصيص» لفوق":"Tap the heart, scroll down, and change the name and message from “Try customizing” above",
 "ملاحظة مهمة:":"Important note:",
-"التخصيص في هاد الـ Demo للتجربة فقط — ما كيتحفظش وما كيتصيفطش، وكيرجع كيف كان ملي تعاود تحلّ الصفحة. الطلب الحقيقي كيبدا بعد الدفع في Gumroad: كتصيفط لينا الاسم والرسالة والصور، وكنصاوبو ليك صفحتك الخاصة وكنرسلو ليك الرابط.":"Customizing this demo is for trying only — nothing is saved or sent, and it resets when you reload. Your real order starts after paying on Gumroad: you send us the name, message and photos, and we build your personal page and send you the link.",
+"التخصيص في هاد الـ Demo للتجربة فقط — ما كيتحفظش وما كيتصيفطش، وكيرجع كيف كان ملي تعاود تحلّ الصفحة. بعد الدفع في Gumroad كيوصلك كود المولّد تلقائياً: كتعمّر الاسم والرسالة والتاريخ واللون، وكيتولّد رابطها الخاص + QR في نفس اللحظة — بلا إيميل وبلا انتظار.":"Customizing this demo is for trying only — nothing is saved or sent, and it resets when you reload. After paying on Gumroad you automatically receive the generator code: fill in the name, message, date and color, and her private link + QR are generated instantly — no email, no waiting.",
 "عندي ليك مفاجأة":"I have a surprise for you",
 "صفحة تصاوبات غير على قبلك… كل كلمة فيها كتقول حاجة وحدة.":"A page made only for you… every word in it says one thing.",
 "اضغطي على القلب باش يفتح ♥":"Tap the heart to open it ♥",
@@ -784,54 +858,50 @@ var I18N={
 "قلب كيفتح + انفجار قلوب":"Opening heart + heart burst",
 "رسالتك مكتوبة حرف بحرف باسمها":"Your message typed letter by letter, with her name",
 "عدّاد أيامكم + أسباب الحب + حكايتكم":"Your days counter + reasons I love you + your story",
-"معرض صوركم والموسيقى الرومانسية":"Your photo gallery + romantic music",
+"معرض صور رومانسية جاهزة والموسيقى":"Ready romantic photo gallery + music",
 "سؤال «نعم / لا» المرح":"The playful Yes/No question",
 "4 ألوان: وردي، بنفسجي، ذهبي، ليلي":"4 colors: rose, violet, gold, midnight",
 "رابط خاص + QR تصيفطو في واتساب أو إنستغرام":"Private link + QR to send on WhatsApp or Instagram",
-"التسليم خلال 24 ساعة من توصّلنا بتفاصيلك كاملة":"Delivered within 24 hours of receiving your complete details",
+"تسليم فوري ذاتي: رابطك + QR في دقيقة بعد الدفع":"Instant self-delivery: your link + QR in one minute after paying",
 "استضافة الصفحة 12 شهراً من نهار التسليم":"Page hosting for 12 months from delivery day",
-"تعديلات صغيرة مجانية خلال 48 ساعة بعد التسليم":"Free small edits within 48 hours after delivery",
+"تعاود تولّد رابط جديد في أي وقت بنفس كود الشراء":"Regenerate a new link anytime with the same purchase code",
 "♥ اشتري الآن من Gumroad":"♥ Buy now on Gumroad",
-"🔒 الدفع آمن ومحمي عبر Gumroad — بلا ما تشارك معلوماتك مع أي حد آخر. بعد الدفع غادي توصلك تعليمات بسيطة باش تصيفط الاسم والرسالة والصور.":"🔒 Payment is secure via Gumroad — your details are never shared with anyone else. After paying you'll get simple instructions to send the name, message and photos.",
+"🔒 الدفع آمن ومحمي عبر Gumroad — بلا ما تشارك معلوماتك مع أي حد آخر. بعد الدفع كيوصلك كود المولّد تلقائياً من Gumroad، وكتصاوب رابطها بنفسك في دقيقة.":"🔒 Payment is secure via Gumroad — your details are never shared with anyone else. After paying, the generator code reaches you automatically from Gumroad, and you build her link yourself in one minute.",
 "✦ كيفاش كتخدم؟":"✦ How it works",
 "3 خطوات… وتوصلها المفاجأة":"3 steps… and the surprise reaches her",
 "اطلب من Gumroad — $14":"Order on Gumroad — $14",
-"اضغط «اشتري الآن»، خلّص بأمان في Gumroad، وغادي توصلك تعليمات إرسال تفاصيلك.":"Tap “Buy now”, pay securely on Gumroad, and you'll receive instructions for sending your details.",
-"صيفط تفاصيلك":"Send your details",
-"بعد الدفع، صيفط لينا: اسمها، توقيعك، المناسبة، رسالتك، تاريخ حكايتكم، صوركم واللون اللي بغيتي — بالنموذج الجاهز لتحت.":"After paying, send us: her name, your signature, the occasion, your message, your story's start date, your photos and your chosen color — using the ready template below.",
-"استلم وصيفط ليها الرابط":"Receive it and send her the link",
-"كنسلّموك صفحتك الخاصة (رابط + QR) خلال 24 ساعة من توصّلنا بتفاصيلك كاملة. صيفطو ليها في واتساب أو إنستغرام… تفتحو، يفتح القلب، وتبدا الرسالة 💖":"We deliver your personal page (link + QR) within 24 hours of receiving your complete details. Send it to her on WhatsApp or Instagram… she opens it, the heart opens, and the letter begins 💖",
+"اضغط «اشتري الآن» وخلّص بأمان في Gumroad — كيوصلك كود المولّد تلقائياً في ملف التسليم.":"Tap “Buy now” and pay securely on Gumroad — the generator code arrives automatically in the delivery file.",
+"عمّر المولّد (دقيقة وحدة)":"Fill in the generator (one minute)",
+"افتح المولّد لتحت، دخّل الكود، وعمّر اسمها ورسالتك وتاريخ حكايتكم واللون. الصورة اختيارية وكتبقى في تيليفونك.":"Open the generator below, enter the code, and fill in her name, your message, your story's start date and the color. A photo is optional and stays on your phone.",
+"انسخ الرابط وصيفطو ليها فوراً":"Copy the link and send it to her instantly",
+"اضغط «توليد» وغادي يخرج ليك رابطها الخاص + QR في نفس اللحظة. صيفطو في واتساب أو إنستغرام… تفتحو، يفتح القلب، وتبدا الرسالة 💖":"Tap “Generate” and her private link + QR appear instantly. Send it on WhatsApp or Instagram… she opens it, the heart opens, and the letter begins 💖",
 "✦ شروط واضحة":"✦ Clear terms",
 "بلا مفاجآت… هادشي اللي غادي يوقع بالضبط":"No surprises… here's exactly what happens",
 "السعر $14 مرة وحدة — نفس السعر هنا وفي Gumroad.":"The price is $14 one-time — the same price here and on Gumroad.",
-"التسليم: 24 ساعة":"Delivery: 24 hours",
-"من لحظة توصّلنا بتفاصيلك كاملة (الاسم، الرسالة، الصور)، كنسلّموك الرابط الخاص + QR خلال 24 ساعة.":"From the moment we receive your complete details (name, message, photos), we deliver your private link + QR within 24 hours.",
+"التسليم: فوري ذاتي":"Delivery: instant & self-service",
+"مباشرة بعد الدفع: كود المولّد كيوصلك تلقائياً من Gumroad، وكتولّد رابطها + QR بنفسك في دقيقة — بلا انتظار وبلا ما تتواصل مع البائع.":"Right after paying: the generator code arrives automatically from Gumroad, and you generate her link + QR yourself in one minute — no waiting, no contacting the seller.",
 "الاستضافة: 12 شهراً":"Hosting: 12 months",
 "صفحتك كتبقى خدامة على الرابط ديالها 12 شهراً من نهار التسليم، بلا أي مصاريف إضافية في هاد المدة.":"Your page stays live on its link for 12 months from delivery day, with no extra fees during that period.",
-"تعديلات صغيرة: 48 ساعة":"Small edits: 48 hours",
-"غلط في الاسم؟ تبديل صورة أو كلمة في الرسالة؟ التعديلات الصغيرة مجانية خلال 48 ساعة بعد التسليم.":"A typo in the name? Swap a photo or a word in the letter? Small edits are free within 48 hours after delivery.",
+"التعديل: في أي وقت":"Edits: anytime",
+"غلط في الاسم أو بغيتي تبدّل الرسالة؟ عاود عمّر المولّد بنفس الكود وولّد رابطاً جديداً فوراً، بلا حدود.":"A typo in the name, or want to change the message? Fill the generator again with the same code and generate a new link instantly, unlimited.",
 "الـ Demo للتجربة فقط":"The demo is for trying only",
-"اللي كتبدّلو في الـ Demo ما كيتحفظش وما كيتصيفطش لينا. الطلب الحقيقي كيبدا بعد الدفع في Gumroad.":"Anything you change in the demo is not saved and not sent to us. Your real order starts after paying on Gumroad.",
-"📋 نموذج تفاصيل الطلب — بعد الدفع":"📋 Order details template — after payment",
-"بعد ما تخلّص في Gumroad، انسخ هاد النموذج، عمّرو، وصيفطو لينا مع صوركم بالرد على إيميل تأكيد الطلب من Gumroad (أو عبر وسيلة التواصل المذكورة في صفحة المنتج). كلما كانت التفاصيل كاملة، كلما تسلّمتي صفحتك أسرع.":"After paying on Gumroad, copy this template, fill it in, and send it to us with your photos by replying to your Gumroad order confirmation email (or via the contact method shown on the product page). The more complete your details, the faster your page is delivered.",
-"📋 انسخ النموذج":"📋 Copy the template",
-"⬇ نزّل تعليمات ما بعد الدفع":"⬇ Download after-payment instructions",
+"اللي كتبدّلو في الـ Demo ما كيتحفظش وما كيتصيفطش لينا. صفحتك الحقيقية كتولّدها بنفسك في المولّد بعد الدفع.":"Anything you change in the demo is not saved and not sent to us. You generate your real page yourself in the generator after paying.",
 "❓ أسئلة الزبناء":"❓ Customer questions",
 "قبل ما تطلب":"Before you order",
 "كيفاش كنطلب؟":"How do I order?",
-"اضغط «اشتري الآن» وغادي تمشي مباشرة لصفحة الشراء الآمنة في Gumroad. السعر $14 مرة وحدة — نفس السعر المعروض هنا. خلّص تما، وتوصلك تعليمات إرسال تفاصيلك.":"Tap “Buy now” and you'll go straight to the secure Gumroad checkout. The price is $14 one-time — the same price shown here. Pay there, and you'll receive instructions for sending your details.",
+"اضغط «اشتري الآن» وغادي تمشي مباشرة لصفحة الشراء الآمنة في Gumroad. السعر $14 مرة وحدة — نفس السعر المعروض هنا. خلّص تما، وكيوصلك كود المولّد تلقائياً في ملف التسليم.":"Tap “Buy now” and you'll go straight to the secure Gumroad checkout. The price is $14 one-time — the same price shown here. Pay there, and the generator code arrives automatically in the delivery file.",
 "واش نقدر نجرّب قبل ما نشري؟":"Can I try before buying?",
 "نعم — الـ Demo اللي في هاد الصفحة هو نفس التجربة: اضغط القلب، بدّل الاسم والرسالة من «جرّب التخصيص»، وشوف النتيجة مباشرة. غير ردّ بالك: تعديلات الـ Demo للتجربة فقط، ما كتحفظش وما كتصيفطش لينا.":"Yes — the demo on this page is the same experience: tap the heart, change the name and message from “Try customizing”, and see the result instantly. Just note: demo changes are for trying only — they aren't saved or sent to us.",
 "شنو غادي يوقع بعد ما نخلّص؟":"What happens after I pay?",
-"غادي توصلك تعليمات بسيطة. كتصيفط لينا الاسم، التوقيع، المناسبة، الرسالة، تاريخ حكايتكم، الصور واللون — بالنموذج الجاهز لفوق — وكنصاوبو صفحتك الخاصة وكنرسلو ليك الرابط + QR خلال 24 ساعة من توصّلنا بتفاصيلك كاملة.":"You'll receive simple instructions. You send us the name, signature, occasion, message, your story's start date, photos and color — using the template above — and we build your personal page and send you the link + QR within 24 hours of receiving your complete details.",
+"كيوصلك كود المولّد تلقائياً من Gumroad. كتدخّلو في المولّد في هاد الصفحة، كتعمّر الاسم والرسالة والتاريخ واللون، وكيتولّد رابطها الخاص + QR فوراً. ما كاين لا إيميل لا انتظار لا تواصل مع البائع.":"The generator code arrives automatically from Gumroad. Enter it in the generator on this page, fill in the name, message, date and color, and her private link + QR are generated instantly. No email, no waiting, no contacting the seller.",
 "شحال غادي تبقى الصفحة خدامة؟":"How long will the page stay online?",
 "الاستضافة مشمولة 12 شهراً من نهار التسليم، بلا مصاريف إضافية في هاد المدة.":"Hosting is included for 12 months from delivery day, with no extra fees during that period.",
 "إلا بغيت نبدّل شي حاجة من بعد؟":"What if I want to change something later?",
-"التعديلات الصغيرة (تصحيح اسم، تبديل صورة، تعديل كلمة في الرسالة) مجانية خلال 48 ساعة بعد التسليم.":"Small edits (fixing a name, swapping a photo, tweaking a word in the letter) are free within 48 hours after delivery.",
+"عاود افتح المولّد بنفس كود الشراء، بدّل اللي بغيتي، وولّد رابطاً جديداً في نفس اللحظة — بلا حدود وبلا ما تستنى حتى حد.":"Reopen the generator with the same purchase code, change whatever you want, and generate a new link instantly — unlimited, without waiting for anyone.",
 "كيفاش غادي توصلها؟":"How will she receive it?",
-"برابط خاص (ومعاه QR) تصيفطو ليها في واتساب أو إنستغرام، وكتفتحو مباشرة في التيليفون بلا حتى تطبيق.":"Through a private link (with a QR code) that you send her on WhatsApp or Instagram — it opens right on her phone, no app needed.",
-"نقدر نبدّل الاسم والصور واللون؟":"Can I change the name, photos and color?",
-"نعم — الاسم، التوقيع، المناسبة، الرسالة، تاريخ البداية، الصور واللون، كلشي قابل للتخصيص في صفحتك الخاصة بعد الطلب.":"Yes — name, signature, occasion, message, start date, photos and color are all customizable in your personal page after ordering.",
+"برابط خاص (ومعاه QR) كتولّدو بنفسك وتصيفطو ليها في واتساب أو إنستغرام، وكتفتحو مباشرة في التيليفون بلا حتى تطبيق — وبلا أسعار أو أزرار بيع.":"Through a private link (with a QR code) that you generate yourself and send her on WhatsApp or Instagram — it opens right on her phone, no app needed, with no prices or buy buttons.",
+"نقدر نبدّل الاسم والرسالة واللون؟":"Can I change the name, message and color?",
+"نعم — الاسم، التوقيع، المناسبة، الرسالة، تاريخ البداية واللون في المولّد. الصورة اختيارية للمعاينة المحلية فقط: ما كترفعش وما كتدخلش في الرابط، والرابط المرسل كيستعمل الصور الرومانسية الجاهزة.":"Yes — name, signature, occasion, message, start date and color in the generator. A photo is optional, for local preview only: it is never uploaded and does not go into the link; the sent link uses the ready romantic photos.",
 "كيفاش كنخلّص؟ واش آمن؟":"How do I pay? Is it safe?",
 "الدفع كيدوز كامل عبر Gumroad، منصة عالمية معروفة للمنتجات الرقمية — معلوماتك البنكية ما كتوصل حتى لشي حد آخر.":"Payment goes entirely through Gumroad, a well-known global platform for digital products — your banking details never reach anyone else.",
 "«بعض الناس كيدخلو حياتك صدفة… وكيولّيو هما الحياة.»":"“Some people enter your life by chance… and become your whole life.”",
@@ -842,7 +912,7 @@ var I18N={
 "خصّص النموذج ✎":"Customize the demo ✎",
 "بدّل أي حاجة وشوف النتيجة مباشرة في الصفحة — هكذا غادي تكون صفحتها هي.":"Change anything and see the result instantly — this is how her page will look.",
 "هاد التخصيص للتجربة فقط: ما كيتحفظش وما كيتصيفطش.":"This customization is for trying only: nothing is saved or sent.",
-"الطلب الحقيقي بعد الدفع في Gumroad، فاش كتصيفط لينا الاسم والرسالة والصور.":"Your real order comes after paying on Gumroad, when you send us the name, message and photos.",
+"بعد الدفع كيوصلك كود المولّد تلقائياً، وكتولّد رابطها الحقيقي بنفسك في دقيقة.":"After paying, the generator code arrives automatically, and you generate her real link yourself in one minute.",
 "اسمها / اسم الحبيب(ة)":"Her / your partner's name",
 "توقيعك":"Your signature",
 "المناسبة":"Occasion",
@@ -853,38 +923,168 @@ var I18N={
 "صورة الغلاف (تصويرتهم)":"Cover photo (your photo together)",
 "لون الصفحة":"Page color",
 "عجباتك؟ اطلبها من Gumroad ♥":"Love it? Order it on Gumroad ♥",
-"شوف النتيجة ♥":"See the result ♥"
+"شوف النتيجة ♥":"See the result ♥",
+"✦ مولّد صفحتك":"✦ Your page generator",
+"بعد الشراء: عمّر وصاوب رابطها في دقيقة":"After buying: fill it in and build her link in one minute",
+"بلا إيميل، بلا انتظار، بلا ما تتواصل مع حتى حد — التسليم فوري وذاتي.":"No email, no waiting, no contacting anyone — delivery is instant and self-service.",
+"كود الشراء":"Purchase code",
+"فعّل المولّد":"Unlock the generator",
+"🔒 المولّد كيتفعّل بالكود اللي كيوصلك تلقائياً في ملف التسليم من Gumroad بعد الدفع.":"🔒 The generator unlocks with the code that reaches you automatically in the Gumroad delivery file after paying.",
+"وردي":"Rose","بنفسجي":"Violet","ذهبي":"Gold","ليلي":"Midnight",
+"صورة اختيارية (معاينة محلية فقط)":"Optional photo (local preview only)",
+"الصورة كتبقى في جهازك: ما كترفعش وما كتدخلش في الرابط المرسل.":"The photo stays on your device: it is never uploaded and does not go into the sent link.",
+"♥ توليد رابطها الآن":"♥ Generate her link now",
+"👁 عاين النتيجة":"👁 Preview the result",
+"رابطها الخاص جاهز 💖":"Her private link is ready 💖",
+"📋 انسخ الرابط":"📋 Copy the link",
+"↗ افتح الرابط للتجربة":"↗ Open the link to test it",
+"💬 صيفطو في واتساب":"💬 Send it on WhatsApp",
+"⬇ نزّل QR":"⬇ Download QR",
+"صيفط الرابط أو QR ليها في واتساب أو إنستغرام — غادي تفتح نسختها هي فقط: بلا أسعار وبلا أزرار بيع.":"Send her the link or QR on WhatsApp or Instagram — she'll open her version only: no prices, no buy buttons.",
+"عندي الكود — افتح المولّد":"I have the code — open the generator"
 };
 var I18N_REV={};Object.keys(I18N).forEach(function(k){I18N_REV[I18N[k]]=k});
 
-var TEMPLATE_AR="طلب صفحة حب مخصصة ♥\n— رقم طلب Gumroad: \n— اسمها / اسم الحبيب(ة): \n— توقيعي: \n— المناسبة (عيد ميلاد / ذكرى / اعتذار / خطوبة / بدون مناسبة): \n— تاريخ بداية الحكاية: \n— اللون (وردي / بنفسجي / ذهبي / ليلي): \n— الرسالة:\n\n— الصور: مرفقة مع هاد الرسالة (صورة غلاف + حتى 3 صور للمعرض)";
-var TEMPLATE_EN="Personalized Love Page order ♥\n— Gumroad order number: \n— Her / partner's name: \n— My signature: \n— Occasion (birthday / anniversary / apology / proposal / none): \n— Story start date: \n— Color (rose / violet / gold / midnight): \n— Message:\n\n— Photos: attached to this message (1 cover photo + up to 3 gallery photos)";
-function renderTemplate(){$("orderTemplate").textContent=lang==="en"?TEMPLATE_EN:TEMPLATE_AR}
-renderTemplate();
 
-$("copyTemplate").addEventListener("click",function(){
-  copyText($("orderTemplate").textContent,lang==="en"?"Template copied — fill it in after paying ♥":"تنسخ النموذج — عمّرو بعد الدفع ♥");
+/* ===== self-service generator: instant link + QR, no seller involved ===== */
+var unlocked=false,lastLink="";
+function hashCode(str){var h=5381;for(var i=0;i<str.length;i++){h=((h*33)^str.charCodeAt(i))>>>0}return h}
+/* Public landing-page address the generated recipient link points to.
+   Set this to the direct public URL of this page (not a shortener,
+   which may drop the ?d= data) when deploying it. */
+var PUBLIC_PAGE_URL="https://raw.githack.com/walid20220/love-page-product/main/index.html";
+var ACCESS_HASH=1178341690; /* purchase code, delivered automatically in the Gumroad file */
+function tryUnlock(code,silent){
+  if(hashCode(String(code||"").trim().toLowerCase())===ACCESS_HASH){
+    unlocked=true;$("genBox").classList.add("unlocked");
+    $("unlockStatus").textContent=lang==="en"?"✅ Generator unlocked — fill in her details and generate her link instantly.":"✅ تفعّل المولّد — عمّر تفاصيلها وولّد رابطها فوراً.";
+    if(!silent)toast(lang==="en"?"Generator unlocked ♥":"تفعّل المولّد ♥");
+    return true;
+  }
+  if(!silent)toast(lang==="en"?"Wrong code — check the Gumroad delivery file":"الكود غلط — شوف ملف التسليم من Gumroad");
+  return false;
+}
+$("unlockBtn").addEventListener("click",function(){tryUnlock($("gCode").value)});
+$("gCode").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();tryUnlock(this.value)}});
+$("goGen").addEventListener("click",closePanel);
+
+/* keep demo customizer and generator in sync */
+var syncPairs=[["fTo","gTo"],["fFrom","gFrom"],["fDate","gDate"],["fMsg","gMsg"]];
+syncPairs.forEach(function(pr){
+  $(pr[1]).value=$(pr[0]).value;
+  $(pr[0]).addEventListener("input",function(){$(pr[1]).value=this.value});
+  $(pr[1]).addEventListener("input",function(){$(pr[0]).value=this.value;applyCustom()});
 });
-$("downloadGuide").addEventListener("click",function(){
-  var guide="PERSONALIZED LOVE PAGE — AFTER-PAYMENT INSTRUCTIONS\n"
-  +"Price: $14 one-time (Gumroad). Delivery: within 24 hours of receiving your complete details. Hosting: 12 months from delivery. Free small edits: within 48 hours after delivery.\n\n"
-  +"1) Pay securely on Gumroad: https://walidmix2.gumroad.com/l/knvgp\n"
-  +"2) Reply to your Gumroad order confirmation email with the template below + your photos (1 cover + up to 3 gallery).\n"
-  +"3) We build your personal page and send you the private link + QR within 24 hours of receiving complete details.\n\n"
-  +TEMPLATE_EN+"\n\n----------------------------------------\n\n"
-  +"صفحة حب مخصصة — تعليمات ما بعد الدفع\n"
-  +"السعر: $14 مرة وحدة (Gumroad). التسليم: خلال 24 ساعة من توصّلنا بتفاصيلك كاملة. الاستضافة: 12 شهراً من التسليم. التعديلات الصغيرة مجانية خلال 48 ساعة بعد التسليم.\n\n"
-  +"1) خلّص بأمان في Gumroad: https://walidmix2.gumroad.com/l/knvgp\n"
-  +"2) جاوب على إيميل تأكيد طلب Gumroad بالنموذج لتحت + صوركم (صورة غلاف + حتى 3 صور للمعرض).\n"
-  +"3) كنصاوبو صفحتك الخاصة وكنرسلو ليك الرابط + QR خلال 24 ساعة من توصّلنا بتفاصيلك كاملة.\n\n"
-  +TEMPLATE_AR+"\n";
-  var a=document.createElement("a");
-  a.href=URL.createObjectURL(new Blob([guide],{type:"text/plain;charset=utf-8"}));
-  a.download="love-page-after-payment-instructions.txt";
+$("gOccasion").selectedIndex=$("fOccasion").selectedIndex;
+$("fOccasion").addEventListener("input",function(){$("gOccasion").selectedIndex=this.selectedIndex});
+$("gOccasion").addEventListener("input",function(){$("fOccasion").selectedIndex=this.selectedIndex;applyCustom()});
+$("gTheme").addEventListener("input",function(){
+  document.body.dataset.theme=this.value;
+  document.querySelectorAll(".swatch").forEach(function(sw){sw.classList.toggle("sel",sw.dataset.theme===$("gTheme").value)});
+});
+$("swatches").addEventListener("click",function(){$("gTheme").value=document.body.dataset.theme});
+$("gPhoto").addEventListener("change",function(){
+  var f=this.files&&this.files[0];if(!f)return;
+  var r=new FileReader();
+  r.onload=function(){$("heroImg").src=r.result;toast(lang==="en"?"Local preview only — the photo is not uploaded and not in the link":"معاينة محلية فقط — الصورة ما كترفعش وما كتدخلش في الرابط")};
+  r.readAsDataURL(f);
+});
+$("genPreview").addEventListener("click",function(){applyCustom();$("previewBtn").click()});
+
+/* payload <-> URL (compressed when the browser supports it) */
+function b64url(bytes){var bin="";for(var i=0;i<bytes.length;i+=8192){bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+8192))}return btoa(bin).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+function unb64url(str){str=str.replace(/-/g,"+").replace(/_/g,"/");while(str.length%4)str+="=";var bin=atob(str),out=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);return out}
+async function encodePayload(obj){
+  var raw=new TextEncoder().encode(JSON.stringify(obj));
+  try{
+    if(window.CompressionStream){
+      var stream=new Blob([raw]).stream().pipeThrough(new CompressionStream("gzip"));
+      var buf=await new Response(stream).arrayBuffer();
+      return "z."+b64url(new Uint8Array(buf));
+    }
+  }catch(e){}
+  return "p."+b64url(raw);
+}
+async function decodePayload(code){
+  var kind=code.slice(0,2),bytes=unb64url(code.slice(2));
+  if(kind==="z."){
+    var stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+    bytes=new Uint8Array(await new Response(stream).arrayBuffer());
+  }
+  return JSON.parse(new TextDecoder().decode(bytes));
+}
+
+$("genBtn").addEventListener("click",async function(){
+  if(!unlocked){
+    toast(lang==="en"?"Enter your Gumroad purchase code first 🔒":"دخّل كود الشراء من Gumroad أولاً 🔒");
+    $("gCode").focus();$("generator").scrollIntoView({behavior:reduced?"auto":"smooth"});return;
+  }
+  if(!$("gTo").value.trim()||!$("gMsg").value.trim()){
+    toast(lang==="en"?"Fill in her name and your message first ♥":"عمّر اسمها ورسالتك أولاً ♥");return;
+  }
+  applyCustom();
+  var payload={t:$("gTo").value.trim(),f:$("gFrom").value.trim(),m:$("gMsg").value.trim(),
+    o:$("gOccasion").selectedIndex,d:$("gDate").value,th:$("gTheme").value,l:lang};
+  var code=await encodePayload(payload);
+  lastLink=PUBLIC_PAGE_URL+"?d="+code;
+  $("shareLink").value=lastLink;
+  $("openLink").href=lastLink;
+  $("waLink").href="https://wa.me/?text="+encodeURIComponent((lang==="en"?"I made something for you ♥ ":"صاوبت ليك حاجة على قبلك ♥ ")+lastLink);
+  $("genResult").hidden=false;
+  var qr=$("qrBox");qr.innerHTML="";
+  var qrOk=false;
+  if(window.QRCode){
+    try{new QRCode(qr,{text:lastLink,width:220,height:220,correctLevel:QRCode.CorrectLevel.M});qrOk=true}catch(e){qr.innerHTML=""}
+  }
+  $("dlQr").style.display=qrOk?"":"none";
+  $("genNote").textContent=!qrOk
+    ?(lang==="en"?"Send her the link on WhatsApp or Instagram — she'll open her version only: no prices, no buy buttons. (QR unavailable for this link — the link itself works.)":"صيفط ليها الرابط في واتساب أو إنستغرام — غادي تفتح نسختها هي فقط: بلا أسعار وبلا أزرار بيع. (QR ما متاحش لهاد الرابط — الرابط نفسو خدام.)")
+    :(lastLink.length>1500
+      ?(lang==="en"?"Send her the link or QR on WhatsApp or Instagram — she'll open her version only: no prices, no buy buttons. The message is long, so the link is the safest option.":"صيفط الرابط أو QR ليها في واتساب أو إنستغرام — غادي تفتح نسختها هي فقط: بلا أسعار وبلا أزرار بيع. الرسالة طويلة، فالرابط هو الخيار الأضمن.")
+      :(lang==="en"?"Send her the link or QR on WhatsApp or Instagram — she'll open her version only: no prices, no buy buttons.":"صيفط الرابط أو QR ليها في واتساب أو إنستغرام — غادي تفتح نسختها هي فقط: بلا أسعار وبلا أزرار بيع."));
+  $("genResult").scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"});
+  burst(innerWidth/2,innerHeight*0.45,34);
+  toast(lang==="en"?"Her link is ready 💖":"رابطها جاهز 💖");
+});
+$("copyLink").addEventListener("click",function(){
+  if(lastLink)copyText(lastLink,lang==="en"?"Her link copied — send it to her 💖":"تنسخ رابطها — صيفطو ليها 💖");
+});
+$("shareLink").addEventListener("click",function(){this.select()});
+$("dlQr").addEventListener("click",function(){
+  var img=$("qrBox").querySelector("img"),cv2=$("qrBox").querySelector("canvas");
+  var href=(img&&img.src&&img.src.indexOf("data:")===0)?img.src:(cv2?cv2.toDataURL("image/png"):"");
+  if(!href){toast(lang==="en"?"QR unavailable — copy the link instead":"QR ما متاحش — انسخ الرابط بدلاً منو");return}
+  var a=document.createElement("a");a.href=href;a.download="love-page-qr.png";
   document.body.appendChild(a);a.click();a.remove();
-  setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
-  toast(lang==="en"?"Instructions downloaded ♥":"تنزّلات التعليمات ♥");
+  toast(lang==="en"?"QR downloaded ♥":"تنزّل QR ♥");
 });
+
+/* open a generated link: recipient-only version, no prices, no selling */
+async function initFromUrl(){
+  var params=new URLSearchParams(location.search);
+  var key=params.get("k")||params.get("code");
+  if(key&&tryUnlock(key,true)&&params.get("make")){
+    setTimeout(function(){$("generator").scrollIntoView({behavior:reduced?"auto":"smooth"})},350);
+  }
+  var d=params.get("d");
+  if(!d)return;
+  try{
+    var o=await decodePayload(d);
+    if(o.t){$("fTo").value=o.t;$("gTo").value=o.t}
+    if(o.f){$("fFrom").value=o.f;$("gFrom").value=o.f}
+    if(o.m){$("fMsg").value=o.m;$("gMsg").value=o.m}
+    if(typeof o.o==="number"&&o.o>=0&&o.o<$("fOccasion").options.length){$("fOccasion").selectedIndex=o.o;$("gOccasion").selectedIndex=o.o}
+    if(o.d){$("fDate").value=o.d;$("gDate").value=o.d}
+    if(o.th&&["rose","violet","gold","midnight"].indexOf(o.th)>-1){
+      document.body.dataset.theme=o.th;$("gTheme").value=o.th;
+      document.querySelectorAll(".swatch").forEach(function(sw){sw.classList.toggle("sel",sw.dataset.theme===o.th)});
+    }
+    if(o.l==="en"&&lang!=="en")setLang("en");
+    applyCustom();
+    document.body.classList.add("recipient","shared");
+    window.scrollTo(0,0);
+  }catch(e){/* broken link: fall back to the normal sales page */}
+}
 
 var DEFAULTS={
  ar:{to:"يا أجمل صدفة",from:"اللي كيبغيك بزاف",msg:"من نهار دخلتي حياتي، وكلشي ولّى عندو معنى آخر. ضحكتك كتصلّح نهاري، وصوتك كيهدّن قلبي، ووجودك حدايا هو أجمل حاجة وقعات ليا.\n\nما كنوعدكش بالكمال، ولكن كنوعدك نبقى ديما حداك: في الفرح وفي التعب، في القرب وفي البعد. حيت الحب الحقيقي ماشي كلام… الحب هو نختارك كل نهار، من جديد."},
@@ -912,14 +1112,15 @@ function setLang(next){
   document.documentElement.dir=next==="en"?"ltr":"rtl";
   document.title=next==="en"?"Personalized Love Page ♥ — a link that opens her heart":"صفحة حب مخصصة ♥ — رابط يفتح قلبها";
   $("langBtn").textContent=next==="en"?"🌐 العربية":"🌐 EN";
+  $("gCode").placeholder=next==="en"?"The code Gumroad sent you after paying":"الكود اللي وصلك من Gumroad بعد الدفع";
   $("langBtn").setAttribute("aria-label",next==="en"?"التبديل إلى العربية":"Switch to English");
   var on=document.body.classList.contains("recipient");
   $("previewBtn").textContent=on?(next==="en"?"✎ Back to seller view":"✎ رجوع لوضع البائع"):(next==="en"?"👁 See it as she will":"👁 شوفها كيما غادي تشوفها هي");
   noBtn.textContent=(next==="en"?noWordsEn:noWords)[Math.min(state.noTries,noWords.length-1)];
-  renderTemplate();
   applyCustom();
 }
 $("langBtn").addEventListener("click",function(){setLang(lang==="en"?"ar":"en")});
+initFromUrl();
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closePanel()});
 </script>
 </body>
